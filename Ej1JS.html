@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora IMC Avanzada</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h2> Calculadora de IMC con recomendaciones</h2>
+  
+  <input type="text" id="nombre" placeholder="Nombre">
+  <input type="number" id="peso" step="0.1" placeholder="Peso (kg)">
+  <input type="number" id="altura" step="0.01" placeholder="Altura (metros, ej: 1.75)">
+  <input type="number" id="edad" placeholder="Edad (años) - opcional">
+  <select id="sexo">
+    <option value="M">Masculino</option>
+    <option value="F">Femenino</option>
+  </select>
+  <button id="btnCalcular">Calcular IMC</button>
+  
+  <div id="resultados" class="resultados"></div>
+
+  <script src="imc.js"></script>
+</body>
+</html>
