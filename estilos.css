@@ -3,7 +3,7 @@ body {
   max-width: 550px;
   margin: auto;
   padding: 20px;
-  background: #e9f5ec;
+  background: #b5c7eb;
 }
 
 input, select, button {
@@ -16,7 +16,7 @@ input, select, button {
 }
 
 button {
-  background: #2e7d32;
+  background: #FFB6C1;
   color: white;
   font-weight: bold;
   cursor: pointer;
@@ -24,11 +24,11 @@ button {
 }
 
 button:hover {
-  background: #1b5e20;
+  background: #996D73;
 }
 
 .resultados {
-  background: white;
+  background: #DCA1A1;
   padding: 15px;
   margin-top: 20px;
   border-radius: 8px;
@@ -36,16 +36,16 @@ button:hover {
 }
 
 .error {
-  color: #c62828;
+  color: #D94C6F;
 }
 
 .recomendacion {
-  background: #e3f2fd;
+  background: #ACCAEC;
   padding: 10px;
-  border-left: 5px solid #1565c0;
+  border-left: 5px solid #A4B677;
   margin-top: 10px;
 }
 
 h2 {
-  color: #1b5e20;
+  color: #C6A685;
 }
