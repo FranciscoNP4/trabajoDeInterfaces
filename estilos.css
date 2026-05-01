@@ -1,9 +1,10 @@
 body {
   font-family: 'Segoe UI', sans-serif;
-  max-width: 550px;
+  width: 90%;
+  height: 30%;
   margin: auto;
   padding: 20px;
-  background: #b5c7eb;
+  background: linear-gradient(135deg, #b5c7eb, #fbc2eb);
 }
 
 input, select, button {
@@ -27,19 +28,33 @@ button:hover {
   background: #996D73;
 }
 
+button:active {
+  transform: scale(0.95);
+}
+
 .resultados {
   background: #DCA1A1;
+  max-width: 30%;
   padding: 15px;
   margin-top: 20px;
   border-radius: 8px;
   box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.5s ease;
 }
 
-.error {
+.resultados.show {
+  opacity: 1;
+  transform: translateY(0);
+  box-shadow: 0 0 15px rgba(255, 182, 193, 0.8);
+}
+
+#error {
   color: #D94C6F;
 }
 
-.recomendacion {
+#recomendacion {
   background: #ACCAEC;
   padding: 10px;
   border-left: 5px solid #A4B677;
@@ -47,5 +62,19 @@ button:hover {
 }
 
 h2 {
-  color: #C6A685;
+  color: #8F7966;
+}
+
+.kitty {
+  width: 20%;
+  height: 20%;
+  max-height: 300px;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+  transition: transform 0.3s ease;
+}
+
+.kitty:hover {
+  transform: scale(1.1);
 }
